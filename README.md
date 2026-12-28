@@ -1,4 +1,8 @@
 # tech-turkiye-awesome 🚀
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ![Tech Türkiye Banner](assets/banner.png)
 
 <p align="center">
