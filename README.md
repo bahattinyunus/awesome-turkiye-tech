@@ -241,6 +241,7 @@ Global yazılım geliştirme, ürün yönetimi ve dijital pazarlama süreçlerin
 * **[Evreka](https://evreka.co/)** - Akıllı atık yönetimi ve saha operasyonları için SaaS çözümleri sunan B2B girişim.
 * **[Firefly](https://firefly.ai/)** - Bulut altyapı yönetimi ve otomasyon araçları.
 * **[HubX](https://hubx.co/)** - Yapay zeka destekli tüketici uygulamaları ve SaaS ürünleri geliştiren teknoloji stüdyosu.
+* **[İletops](https://iletops.com/)** - Türkiye'deki sunuculardan API ve SMTP ile işlem e-postası gönderim servisi.
 * **[Insider](https://useinsider.com/)** - Yapay zeka destekli çok kanallı müşteri deneyimi ve pazarlama platformu (SaaS Unicorn).
 * **[Jotform](https://www.jotform.com/)** - Dünya çapında 25 milyondan fazla kullanıcısı olan çevrimiçi form ve veri toplama platformu.
 * **[Lyrebird Studio](https://www.lyrebirdstudio.net/)** - Mobil fotoğraf ve video düzenleme uygulamaları geliştiren büyük ölçekli uygulama stüdyosu.
